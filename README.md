@@ -2,14 +2,10 @@
 
 Dual-loop closed-loop control of an **80 kHz, 12 V → 24 V CCM boost DC-DC converter** in **MATLAB/Simulink**, using Type-II compensators for both the fast inner inductor-current loop and the slower outer output-voltage loop.
 
-*Course Project — EE661 | Dept. of EEE, IIT Guwahati*  
-*Supervisor: Dr. Shabari Nath, Associate Professor*
 
 ---
 
 ## 1. Converter Specifications & Power Stage
-
-> **Note:** The nominal output voltage of `24 V` is estimated from the initial load resistance (`R = 11.519 Ω`, matching `50 W` at `24 V`). Update `Vout` below if your `Vref` step blocks use a different nominal value.
 
 | Parameter | Symbol | Value |
 | :--- | :---: | :---: |
