@@ -17,4 +17,4 @@ Dual-loop closed-loop control of an **80 kHz, 12 V → 24 V CCM boost DC-DC conv
 | Inductance | $L$ | 135 µH |
 | Output Capacitance | $C$ | 81.38 µF |
 | MOSFET On-Resistance / Body Diode | $R_{\text{on}}$ / $R_d, V_f$ | 0.1 Ω / 0.01 Ω, 0 V ($R_s = 10^5\ \Omega$) |
-| Power Diode | $R_{\text{on}}$ / $V_f$ |
+
